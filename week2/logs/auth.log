@@ -1,0 +1,3 @@
+2026-12-26 INFO user=gijae login succes
+2026-12-26 ERROR user=admin login failed
+2026-12-26 WARN user=guest password mismatch
